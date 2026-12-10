@@ -2838,12 +2838,7 @@
     }
 
     function defaultZones() {
-      const base = () => [
-        { id: crypto.randomUUID(), name: "오전", start: "06:00", end: "12:00", color: "#688f7b" },
-        { id: crypto.randomUUID(), name: "오후", start: "12:00", end: "18:00", color: "#5b7c99" },
-        { id: crypto.randomUUID(), name: "야간", start: "22:30", end: "01:00", color: "#7b6d99" }
-      ];
-      return { 0: base(), 1: base(), 2: base(), 3: base(), 4: base(), 5: base(), 6: base() };
+      return { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] };
     }
 
     function createEmptyReflection() {
